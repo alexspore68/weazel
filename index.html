@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Formulario de Registro</h1>
+        <form action="#" method="post">
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono">
+
+            <label for="rol">Rol deseado:</label>
+            <select id="rol" name="rol">
+                <option value="reportero">Reportero</option>
+                <option value="camarografo">Camarógrafo</option>
+                <option value="editor">Editor</option>
+                <option value="otro">Otro</option>
+            </select>
+
+            <label for="experiencia">Experiencia en roleo:</label>
+            <textarea id="experiencia" name="experiencia" rows="4"></textarea>
+
+            <label for="historia">Historia de tu personaje:</label>
+            <textarea id="historia" name="historia" rows="6"></textarea>
+
+            <button type="submit">Enviar Solicitud</button>
+        </form>
+    </div>
+</body>
+</html>
